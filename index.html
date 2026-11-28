@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#4a1228">
-<meta name="description" content="Meet someone who feels like home. Heart Love brings kind, intentional singles together for something real.">
-<title>Heart Love — Where your story begins</title>
+<meta name="description" content="HEARTERLOVE brings people and cultures together. Meet someone across borders and start a meaningful love story.">
+<title>HEARTERLOVE — Love Across Borders</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,100;1,9..144,300..600,100&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -13,7 +13,7 @@
 :root{
   color-scheme: light;
   --plum:#2a0f1b; --wine-deep:#3d1124; --wine:#5c1a33; --wine-soft:#8a3b52;
-  --rose:#f2c9c4; --blush:#fbe7e1; --cream:#fff6ee; --paper:#fffdfa;
+  --rose:#e7cfac; --blush:#f6e8d7; --cream:#fff6ee; --paper:#fffdfa;
   --gold:#e9bf63; --gold-light:#ffdfa0; --ink:#34202a; --muted:#7a6269;
   --line:rgb(92 26 51 / 13%);
   --serif:"Fraunces", Georgia, "Times New Roman", serif;
@@ -117,6 +117,19 @@ h1,h2,h3,p{margin-top:0}
 .section h2 em{font-style:italic;font-weight:300;color:var(--wine-soft)}
 .section .eyebrow{color:var(--wine-soft)}
 .lead{max-width:32em;color:var(--muted);font-size:17px;line-height:1.8}
+
+/* Love across borders */
+.borders{background:var(--cream)}
+.borders-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(38px,7vw,100px)}
+.globe-figure{position:relative;width:min(100%,470px);justify-self:center;margin:0}
+.globe-frame{position:relative;aspect-ratio:1;overflow:hidden;border:1px solid rgb(233 191 99 / 55%);border-radius:50%;background:radial-gradient(circle at 50% 45%,#6b3040,#2a0f1b 72%);box-shadow:0 28px 70px rgb(42 15 27 / 20%),0 0 0 12px rgb(233 191 99 / 10%)}
+.globe-frame img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.globe-caption{position:absolute;right:-8px;bottom:28px;display:grid;gap:3px;padding:13px 18px;border:1px solid rgb(233 191 99 / 40%);border-radius:16px;background:var(--wine-deep);color:var(--cream);box-shadow:0 14px 34px rgb(42 15 27 / 20%)}
+.globe-caption strong{color:var(--gold-light);font-family:var(--serif);font-size:17px;font-weight:500}
+.globe-caption span{font-size:12px}
+.borders-copy .lead{margin-bottom:24px}
+.border-values{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 28px;padding:0;list-style:none}
+.border-values li{padding:8px 12px;border:1px solid rgb(92 26 51 / 15%);border-radius:999px;color:var(--wine);font-size:13px;font-weight:600}
 
 /* Intro with arch collage */
 .intro-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:clamp(36px,6vw,96px)}
@@ -234,7 +247,7 @@ h1,h2,h3,p{margin-top:0}
 .footer-links a:hover{color:var(--gold-light);transform:translateX(5px)}
 .footer-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:22px 0;border-top:1px solid rgb(255 255 255 / 12%)}
 .copyright{margin:0;font-size:13px;color:rgb(255 253 250 / 62%)}
-.footer-word{margin-top:-.05em;text-align:center;white-space:nowrap;font-family:var(--serif);font-weight:600;font-size:clamp(70px,17.5vw,270px);line-height:.78;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgb(255 223 160 / 22%);background:linear-gradient(180deg,rgb(255 223 160 / 14%),transparent 85%);-webkit-background-clip:text;background-clip:text;user-select:none;pointer-events:none;overflow:hidden;font-variation-settings:"SOFT" 100,"opsz" 144;transform:translateY(8%)}
+.footer-word{margin-top:-.05em;text-align:center;white-space:nowrap;font-family:var(--serif);font-weight:600;font-size:clamp(60px,13.4vw,210px);line-height:.78;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgb(255 223 160 / 22%);background:linear-gradient(180deg,rgb(255 223 160 / 14%),transparent 85%);-webkit-background-clip:text;background-clip:text;user-select:none;pointer-events:none;overflow:hidden;font-variation-settings:"SOFT" 100,"opsz" 144;transform:translateY(8%)}
 
 /* back to top: round arrow, appears after scrolling */
 .to-top{position:fixed;z-index:40;right:clamp(14px,2.4vw,28px);bottom:clamp(14px,2.4vw,28px);width:48px;height:48px;display:grid;place-items:center;color:var(--plum);background:var(--gold);border:0;border-radius:50%;box-shadow:0 12px 28px rgb(26 6 15 / 35%);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,transform .25s var(--ease),visibility .25s,background .2s}
@@ -251,8 +264,9 @@ h1,h2,h3,p{margin-top:0}
 @media (max-width:980px){
   .hero-grid{grid-template-columns:1fr;padding:116px 0 80px}
   .chat{justify-self:start;transform:none;width:min(420px,100%)}
-  .intro-grid,.steps-inner,.faq-layout,.join-inner{grid-template-columns:1fr}
+  .intro-grid,.borders-layout,.steps-inner,.faq-layout,.join-inner{grid-template-columns:1fr}
   .steps-copy{position:static}
+  .globe-figure{width:min(100%,400px)}
   .collage{max-width:560px;margin-inline:auto;width:100%}
   .card-photo,.card-c{grid-column:span 12}.card-a,.card-b{grid-column:span 6}
   .story-grid{grid-template-columns:1fr 1fr}.story:nth-child(2){transform:none}.story.reveal.is-visible:nth-child(2){transform:none}
@@ -343,7 +357,7 @@ h1,h2,h3,p{margin-top:0}
   .footer-top{gap:26px 20px}
   .footer-bar{padding:18px 0 14px;flex-direction:column;align-items:flex-start;gap:6px}
   .copyright{font-size:12px}
-  .footer-word{font-size:clamp(56px,20vw,120px);margin-top:4px}
+  .footer-word{font-size:clamp(40px,12.5vw,82px);margin-top:4px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}
@@ -358,15 +372,16 @@ h1,h2,h3,p{margin-top:0}
 
 <header class="site-header">
   <div class="container nav-wrap">
-    <a class="brand" href="#home" aria-label="Heart Love home">
+    <a class="brand" href="#home" aria-label="HEARTERLOVE home">
       <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg></span>
-      <span>Heart Love</span>
+      <span>HEARTERLOVE</span>
     </a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
       <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
     </button>
     <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
       <a href="#why-heart-love">Our approach</a>
+      <a href="#love-across-borders">Across borders</a>
       <a href="#how-it-works">How it works</a>
       <a href="#stories">Stories</a>
       <a href="#faq">Good to know</a>
@@ -385,26 +400,26 @@ h1,h2,h3,p{margin-top:0}
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="container hero-grid">
       <div class="hero-content">
-        <p class="eyebrow">For the love that feels like you</p>
-        <h1 id="hero-title">A little closer to <em>your person.</em></h1>
-        <p class="hero-copy">The best kind of connection starts with being yourself. Meet thoughtful people who are ready for something real, just like you.</p>
+        <p class="eyebrow">International dating, with heart</p>
+        <h1 id="hero-title">Love <em>Across Borders.</em></h1>
+        <p class="hero-copy">One world. Many cultures. Endless possibilities. Meet thoughtful people across borders who share your hopes for a meaningful relationship.</p>
         <div class="hero-actions">
-          <a class="button" href="#join">Start your story <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a class="button button-ghost" href="#how-it-works">See how it works</a>
+          <a class="button" href="#join">Join HEARTERLOVE <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="button button-ghost" href="#love-across-borders">Explore the world</a>
         </div>
-        <p class="hero-note">More meaningful hellos. More room for real connection.</p>
+        <p class="hero-note">Where hearts meet, love begins.</p>
       </div>
 
-      <div class="chat" aria-label="Sample conversation on Heart Love">
+      <div class="chat" aria-label="Sample international conversation on HEARTERLOVE">
         <div class="chat-head">
           <span class="chat-avatar" aria-hidden="true">A</span>
-          <div><strong>Amara</strong><span>Online now</span></div>
+          <div><strong>Amara</strong><span>Accra, Ghana · 4,800 km away</span></div>
         </div>
         <div class="chat-body" id="chat-body">
-          <div class="msg them">You said you love slow Sundays. Define slow.</div>
-          <div class="msg me">Late breakfast, a long walk and one very good playlist.</div>
-          <div class="msg them">Okay, that is a yes from me.</div>
-          <div class="msg me">Coffee Saturday, then? I know a quiet spot.</div>
+          <div class="msg them">I grew up in Accra and moved to London last year.</div>
+          <div class="msg me">What do you miss most about home?</div>
+          <div class="msg them">Sunday jollof with everyone around the table. You?</div>
+          <div class="msg me">Long talks after dinner. We have stories to swap.</div>
           <div class="typing" id="typing" aria-hidden="true"><i></i><i></i><i></i></div>
         </div>
         <div class="chat-foot">Sample conversation for this preview</div>
@@ -423,15 +438,15 @@ h1,h2,h3,p{margin-top:0}
         <div class="trust-track">
           <div class="trust-group">
             <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Kindness comes first</span>
-            <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Here for the real thing</span>
+            <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Love has no borders</span>
             <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Your pace, always</span>
-            <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Good people, good intentions</span>
+            <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Many cultures, shared hopes</span>
           </div>
           <div class="trust-group" aria-hidden="true">
             <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Kindness comes first</span>
-            <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Here for the real thing</span>
+            <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Love has no borders</span>
             <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Your pace, always</span>
-            <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Good people, good intentions</span>
+            <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg>Many cultures, shared hopes</span>
           </div>
         </div>
       </div>
@@ -442,13 +457,39 @@ h1,h2,h3,p{margin-top:0}
     </div>
   </section>
 
+  <!-- International dating -->
+  <section class="section borders" id="love-across-borders" aria-labelledby="borders-title">
+    <div class="container borders-layout">
+      <figure class="globe-figure reveal">
+        <div class="globe-frame">
+          <img src="globe.jpeg" alt="A globe wrapped in the flags of countries around the world" width="1280" height="1226" loading="lazy">
+        </div>
+        <figcaption class="globe-caption">
+          <strong>One world</strong>
+          <span>Many ways to find each other</span>
+        </figcaption>
+      </figure>
+      <div class="borders-copy reveal">
+        <p class="eyebrow">Love knows no borders</p>
+        <h2 id="borders-title">Two worlds. One <em>beautiful beginning.</em></h2>
+        <p class="lead">From different countries, cultures and corners of the world, meaningful connection can start with one simple hello. HEARTERLOVE brings international singles together around what matters most: shared values, curiosity and the hope of finding lasting love.</p>
+        <ul class="border-values" aria-label="HEARTERLOVE values">
+          <li>Many cultures</li>
+          <li>Shared intentions</li>
+          <li>Connection without borders</li>
+        </ul>
+        <a class="button button-wine" href="#join">Start your story <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </section>
+
   <!-- Intro -->
   <section class="section intro" id="why-heart-love">
     <div class="container intro-grid">
       <div class="reveal">
-        <p class="eyebrow">Less swiping, more feeling</p>
-        <h2>Every good love story starts with <em>being yourself.</em></h2>
-        <p class="lead">Dating should feel exciting, not exhausting. Heart Love is a softer place to meet people who share your values, your curiosity and your hope for a real connection.</p>
+        <p class="eyebrow">Your story, your way</p>
+        <h2>A good love story starts with <em>being yourself.</em></h2>
+        <p class="lead">Dating should feel exciting, not exhausting. HEARTERLOVE makes room for different backgrounds, shared values and the hope of finding someone who feels like home, wherever home may be.</p>
       </div>
       <div class="collage reveal" aria-hidden="true">
         <div class="arch arch-a"><img src="https://images.unsplash.com/photo-1761839258513-099c3121d72d?auto=format&fit=crop&q=75&w=800" alt="" loading="lazy" onerror="this.remove()"></div>
@@ -463,31 +504,31 @@ h1,h2,h3,p{margin-top:0}
   <section class="section features" aria-labelledby="features-title">
     <div class="container">
       <div class="sec-head reveal">
-        <p class="eyebrow">Made for meaningful</p>
+        <p class="eyebrow">Made for connection across cultures</p>
         <h2 id="features-title">A little more heart in <em>every hello.</em></h2>
       </div>
       <div class="bento">
         <article class="card card-photo reveal">
           <img src="https://images.unsplash.com/photo-1571771894806-9668f47e6666?auto=format&fit=crop&q=75&w=1200" alt="A couple laughing together" loading="lazy" onerror="this.remove()">
           <div class="txt">
-            <h3>Connection over checklists</h3>
-            <p>Go beyond the quick hello and get to know the little things that make someone who they are.</p>
+            <h3>Connection across cultures</h3>
+            <p>Go beyond a quick hello. Discover someone's traditions, perspective and the little things that make them who they are.</p>
           </div>
         </article>
         <article class="card card-a reveal">
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 19 6v5c0 4.7-3 8-7 10-4-2-7-5.3-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12h6m-3-3v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-          <h3>Room to be yourself</h3>
-          <p>Share what matters to you, take your time, and build something at a pace that feels right.</p>
+          <h3>Bring your whole world</h3>
+          <p>Share your background, language, traditions and the things that make your story uniquely yours.</p>
         </article>
         <article class="card card-b reveal">
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0m3-8a3 3 0 1 0 0-6m1 8a5 5 0 0 1 2 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-          <h3>Good people, good intentions</h3>
-          <p>Meet a community of people who are here for thoughtful conversations and genuine possibility.</p>
+          <h3>Good people, shared intentions</h3>
+          <p>Meet international singles who value thoughtful conversations, mutual respect and genuine possibility.</p>
         </article>
         <article class="card card-c reveal">
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v11H9l-5 4V5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
           <h3>Conversation starters that feel natural</h3>
-          <p>Prompts drawn from what someone actually shared, so the first message is never just &ldquo;hey&rdquo;.</p>
+          <p>Find an easy first hello in the places your stories, interests and cultures meet.</p>
         </article>
       </div>
     </div>
@@ -497,24 +538,24 @@ h1,h2,h3,p{margin-top:0}
   <section class="section stories" id="stories" aria-labelledby="stories-title">
     <div class="container">
       <div class="sec-head reveal">
-        <p class="eyebrow">A little love</p>
+        <p class="eyebrow">Across miles and cultures</p>
         <h2 id="stories-title">The kind of stories we <em>hope to help write.</em></h2>
       </div>
       <div class="story-grid">
         <article class="story reveal">
           <div class="story-img"><img src="https://images.unsplash.com/photo-1763713512972-58f361318408?auto=format&fit=crop&q=75&w=900" alt="A couple dancing in a doorway" loading="lazy" onerror="this.remove()"><span class="story-tag">Sample story</span></div>
-          <div class="story-body"><h3>Started with a playlist</h3><p>One shared song led to a three-hour chat, then a first call, then a very long walk.</p></div>
+          <div class="story-body"><h3>A playlist across the miles</h3><p>A shared love of music turned two different time zones into one long, laughter-filled call.</p></div>
         </article>
         <article class="story reveal">
           <div class="story-img"><img src="https://images.unsplash.com/photo-1526098896559-3faac6860eb1?auto=format&fit=crop&q=75&w=900" alt="A smiling couple dressed up outdoors" loading="lazy" onerror="this.remove()"><span class="story-tag">Sample story</span></div>
-          <div class="story-body"><h3>Slow, then sure</h3><p>No rush, no pressure. They took their time and knew when it felt right.</p></div>
+          <div class="story-body"><h3>Two cultures, one table</h3><p>They traded family recipes, favorite traditions and, eventually, a seat at the same table.</p></div>
         </article>
         <article class="story reveal">
           <div class="story-img"><img src="https://images.unsplash.com/photo-1746399716252-cd681d95bde8?auto=format&fit=crop&q=75&w=900" alt="A couple smiling and embracing" loading="lazy" onerror="this.remove()"><span class="story-tag">Sample story</span></div>
-          <div class="story-body"><h3>Home in each other</h3><p>Two people who wanted the same simple things, and finally found someone who did too.</p></div>
+          <div class="story-body"><h3>Home in each other</h3><p>Different beginnings, a shared vision for the future and a place that felt like home to both.</p></div>
         </article>
       </div>
-      <p class="story-note">Sample stories and photos are placeholders for this preview.</p>
+      <p class="story-note">These are illustrative sample stories for the HEARTERLOVE preview.</p>
     </div>
   </section>
 
@@ -522,15 +563,15 @@ h1,h2,h3,p{margin-top:0}
   <section class="section steps" id="how-it-works">
     <div class="container steps-inner">
       <div class="steps-copy reveal">
-        <p class="eyebrow">Easy as a first hello</p>
-        <h2 id="steps-title">Let the good part <em>begin.</em></h2>
-        <p class="lead">No complicated playbook. Just a few simple steps toward meeting someone who makes you smile.</p>
+        <p class="eyebrow">A first hello can go anywhere</p>
+        <h2 id="steps-title">Let the world bring you <em>closer.</em></h2>
+        <p class="lead">Start with your own story, find someone whose world sparks your curiosity, and let a real connection grow naturally.</p>
         <p style="margin-top:28px"><a class="button button-wine" href="#join">Join the waiting list</a></p>
       </div>
       <ol class="steps-list" aria-labelledby="steps-title">
         <li class="step reveal"><span class="step-number">1</span><div><h3>Show up as you</h3><p>Tell your story in your own words. The right people will want to know the real you.</p></div></li>
-        <li class="step reveal"><span class="step-number">2</span><div><h3>Find a little common ground</h3><p>Discover people whose outlook, interests and intentions feel in tune with yours.</p></div></li>
-        <li class="step reveal"><span class="step-number">3</span><div><h3>Start with a conversation</h3><p>Say hello, share a laugh, and see where a genuine connection might lead.</p></div></li>
+        <li class="step reveal"><span class="step-number">2</span><div><h3>Discover someone new</h3><p>Meet people from different places who share your values, interests and intentions.</p></div></li>
+        <li class="step reveal"><span class="step-number">3</span><div><h3>Make space for a real connection</h3><p>Swap stories, learn about each other's worlds and see where your shared hopes might lead.</p></div></li>
       </ol>
     </div>
   </section>
@@ -541,7 +582,7 @@ h1,h2,h3,p{margin-top:0}
       <div class="sec-head reveal" style="margin-bottom:0">
         <p class="eyebrow">Comfortable from the first hello</p>
         <h2>Designed so you can <em>relax.</em></h2>
-        <p class="lead">Feeling safe is part of feeling open. These are the things Heart Love is being designed around.</p>
+        <p class="lead">Feeling safe is part of feeling open. These are the values HEARTERLOVE is being designed to put first.</p>
       </div>
       <div class="safe-grid">
         <div class="safe reveal"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 19 6v5c0 4.7-3 8-7 10-4-2-7-5.3-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Verified profiles</h3><p>Real people, confirmed, so you can start from trust.</p></div>
@@ -555,8 +596,8 @@ h1,h2,h3,p{margin-top:0}
   <section class="quote">
     <img class="quote-bg" src="https://images.unsplash.com/photo-1526098896559-3faac6860eb1?auto=format&fit=crop&q=60&w=1600" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">
     <div class="container">
-      <blockquote>The most beautiful thing you can be is yourself. That is where the right story starts.</blockquote>
-      <p>A little reminder from Heart Love</p>
+      <blockquote>“Love begins when two worlds meet, and two hearts feel at home.”</blockquote>
+      <p>Where hearts meet, love begins</p>
     </div>
   </section>
 
@@ -569,10 +610,10 @@ h1,h2,h3,p{margin-top:0}
         <p class="lead">A few things you might be wondering before your first hello.</p>
       </div>
       <div class="faq-list reveal">
-        <details class="faq-item" open><summary>Who is Heart Love for?</summary><p>For grown-ups who want to meet with intention, be treated with kindness, and stay open to a meaningful connection.</p></details>
-        <details class="faq-item"><summary>Do I have to rush into anything?</summary><p>Not at all. Take your time, get comfortable, and let every conversation unfold at a pace that feels right for you.</p></details>
-        <details class="faq-item"><summary>How do you keep dating thoughtful?</summary><p>We believe good connections grow from honesty and respect. Start with a conversation, trust your instincts, and make choices that feel comfortable for you.</p></details>
-        <details class="faq-item"><summary>When does Heart Love open?</summary><p>We are getting ready. Leave your email below and you will be among the first to hear.</p></details>
+        <details class="faq-item" open><summary>Who is HEARTERLOVE for?</summary><p>For singles open to a meaningful relationship and curious about meeting someone from a different country, culture or corner of the world.</p></details>
+        <details class="faq-item"><summary>Can I meet someone in another country?</summary><p>Yes. HEARTERLOVE is built around international dating: discovering people beyond your borders while looking for shared values and a genuine connection.</p></details>
+        <details class="faq-item"><summary>How do I start a conversation across cultures?</summary><p>Begin with curiosity and kindness. Ask about the things that matter to each other, share your own story and let the conversation find its natural rhythm.</p></details>
+        <details class="faq-item"><summary>When does HEARTERLOVE open?</summary><p>We are getting ready. Leave your email below and you will be among the first to hear.</p></details>
       </div>
     </div>
   </section>
@@ -584,7 +625,7 @@ h1,h2,h3,p{margin-top:0}
       <div class="join-copy reveal">
         <p class="eyebrow">Your next chapter</p>
         <h2>Ready when <em>your heart is.</em></h2>
-        <p>Leave your email and be first to hear when Heart Love opens its doors.</p>
+        <p>Wherever you call home, your next chapter can start here. Leave your email to hear when HEARTERLOVE opens its doors.</p>
       </div>
       <form class="join-form reveal" novalidate>
         <div class="form-card">
@@ -605,12 +646,12 @@ h1,h2,h3,p{margin-top:0}
   <div class="container">
     <div class="footer-top">
       <div class="footer-brand-col">
-        <a class="brand" href="#home" aria-label="Heart Love home">
+        <a class="brand" href="#home" aria-label="HEARTERLOVE home">
           <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8.3 2.7 4.5 6.4 4.5c2.2 0 3.7 1.2 5.6 3.2 1.9-2 3.4-3.2 5.6-3.2 3.7 0 5.5 3.8 4 7.1C19.5 16.4 12 21 12 21Z"/></svg></span>
-          <span>Heart Love</span>
+          <span>HEARTERLOVE</span>
         </a>
-        <p class="footer-tag">A softer place to meet people who are ready for something real.</p>
-        <div class="footer-socials" role="group" aria-label="Heart Love social profiles, links coming soon">
+        <p class="footer-tag">Where Hearts Meet, Love Begins.</p>
+        <div class="footer-socials" role="group" aria-label="HEARTERLOVE social profiles, links coming soon">
           <span class="social-icon" role="img" aria-label="Instagram, coming soon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.5" cy="6.8" r="1" fill="currentColor"/></svg></span>
           <span class="social-icon" role="img" aria-label="Facebook, coming soon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6a22 22 0 0 0-2.5-.1c-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z"/></svg></span>
           <span class="social-icon" role="img" aria-label="TikTok, coming soon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.1 7.3a5.2 5.2 0 0 1-3.2-3.5V3h-3.5v12.4a2.4 2.4 0 1 1-2.4-2.4c.4 0 .7.1 1 .2V9.7a6 6 0 1 0 4.9 5.9V9.2a8.6 8.6 0 0 0 5 1.6V7.3h-1.8Z"/></svg></span>
@@ -619,6 +660,7 @@ h1,h2,h3,p{margin-top:0}
       <nav class="footer-col" aria-label="Quick links">
         <h3>Quick links</h3>
         <ul class="footer-links">
+          <li><a href="#love-across-borders">Love Across Borders</a></li>
           <li><a href="#why-heart-love">Our approach</a></li>
           <li><a href="#how-it-works">How it works</a></li>
           <li><a href="#stories">Stories</a></li>
@@ -634,11 +676,11 @@ h1,h2,h3,p{margin-top:0}
       </nav>
     </div>
     <div class="footer-bar">
-      <p class="copyright">&copy; <span id="current-year"></span> Heart Love. Made for meaningful.</p>
-      <p class="copyright footer-made">Made with care, for people ready to love.</p>
+      <p class="copyright">&copy; <span id="current-year"></span> HEARTERLOVE. Love Across Borders.</p>
+      <p class="copyright footer-made">Where hearts meet, love begins.</p>
     </div>
   </div>
-  <div class="footer-word" aria-hidden="true">Heart Love</div>
+  <div class="footer-word" aria-hidden="true">HEARTERLOVE</div>
 </footer>
 
 <button class="to-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
